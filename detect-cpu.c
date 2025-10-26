@@ -1,12 +1,12 @@
 /* program that prints the type of CPU it is running on and the
  * number of cores it has.the program is written in C and uses
-    * the POSIX sysconf() function to get the number of cores.
-*/
+ * the POSIX sysconf() function to get the number of cores.
+ */
 #include <stdio.h>
 #include <stdlib.h>
+#include <string.h>
 #include <unistd.h>
 #include <sys/sysinfo.h>
-
 
 // declare and define the function to get type of CPU
 // declare and define the function to get number of cores
